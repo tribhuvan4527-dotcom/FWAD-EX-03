@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Student</title>
+</head>
+<body>
+
+    <h1>Student Management System</h1>
+    <h2>Add New Student</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+        Name: <input type="text" name="name" required><br><br>
+        Register No.: <input type="text" name="register_no" required><br><br>
+        Department: <input type="text" name="department" required><br><br>
+        Course: <input type="text" name="course" required><br><br>
+        Email: <input type="email" name="email" required><br><br>
+        <button type="submit">Add Student</button>
+    </form>
+
+    <br>
+    <a href="{% url 'home' %}">Back to Student Records</a>
+
+    <p>Designed by A.TRIBHUVAN</p>
+
+</body>
+</html>
