@@ -29,6 +29,7 @@ Step 10:Run the Django development server and perform all CRUD operations throug
 PROGRAM
 
 OUTPUT
+<img width="760" height="448" alt="output" src="https://github.com/user-attachments/assets/3bd283a8-b18a-4e0d-976a-ebdd6b0df731" />
 
 RESULT
 
